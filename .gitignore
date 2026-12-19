@@ -1,0 +1,8 @@
+# No hacer seguimoiento a estos archivos
+*.DS_Store
+*.exe
+*.app
+*.dmg
+
+# No rasterar la carpeta temp/
+temp/
